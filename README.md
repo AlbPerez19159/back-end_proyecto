@@ -2,6 +2,8 @@
 
 API REST en Python/FastAPI para generar modelos 3D de árboles y exportarlos en formato STL.
 
+> 🔗 **Repositorio frontend:** [github.com/AlbPerez19159/front_proyecto](https://github.com/AlbPerez19159/front_proyecto)
+
 ## Tecnologías
 
 - Python 3.11
